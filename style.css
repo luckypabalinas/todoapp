@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.todo-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Input and button container */
+.todo-form {
+    display: flex;
+    gap: 10px;
+}
+
+/* input */
+.todo-form input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* button */
+.todo-form button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3b82f6;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.todo-form button:hover {
+    background-color: #2563eb;
+}
+
+/* task list */
+#todoList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* individual task */
+#todoList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f4f6f9;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* completed task */
+#todoList li.completed {
+    text-decoration: line-through;
+    color: #999;
+    opacity: 0.7;
+}
+
+#todoList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+/* button */
+
+.button-container {
+    display: flex;
+    gap: 8px;
+}
+
+.delete-button {
+    background-color: red;
+    color: white;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-button {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* responsive */
+@media (max-width: 480px) {
+    .todo-container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+}
